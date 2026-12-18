@@ -32,3 +32,8 @@ curl -X PUT http://localhost:3000/api/incidencias/1 `
   -H "Content-Type: application/json" `
   -d '{"prioridad":"alta","estado":"resuelta"}'
 ```
+
+## Respuestas de error
+
+- `400` devuelve `error` y una lista `detalle` con las validaciones fallidas.
+- `404` se usa para incidencias inexistentes y rutas no registradas.
