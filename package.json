@@ -1,0 +1,15 @@
+{
+  "name": "incidencias-api",
+  "version": "1.0.0",
+  "description": "Microservicio REST en memoria para mesa de ayuda TI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["express", "api", "incidencias"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
